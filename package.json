@@ -1,0 +1,11 @@
+{
+  "name": "kcis-lk-2025-prom-raffle-logic",
+  "version": "1.0.0",
+  "description": "Isolated core logic for the KCIS LK 2025 Prom Raffle draw.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "author": "Null",
+  "license": "ISC"
+}
